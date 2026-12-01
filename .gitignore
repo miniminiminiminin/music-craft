@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.nbi
+*.nbc
+# render outputs
+*_out/
+*.wav
+*.mp3
+*.flac
